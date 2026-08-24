@@ -1,0 +1,133 @@
+/* =========================
+   Thanh menu (Navbar)
+========================= */
+/* Logo */
+
+/* Link trong menu */
+.nav-links .nav-link,
+.nav-header .nav-link {
+  font-weight: 600;
+  padding: 8px 12px;
+  margin: 0 6px;
+}
+
+.nav-links .nav-link:hover,
+.nav-header .nav-link:hover {
+  color: #ffc107 !important;
+  border-bottom: 2px solid #ffc107;
+}
+
+/* Text-nav riêng */
+.text-nav {
+  font-size: 15px !important;
+  margin: 0 12px;
+}
+
+/* Icon chuông */
+.icon-bell {
+  /* color: #0d47a1;
+  transition: transform 0.2s ease; */
+  /* transition: all 0.3s ease; */
+  transition: color 0.2s ease, border-bottom-color 0.2s ease;
+}
+
+.icon-bell:hover {
+  transform: scale(1.1);
+}
+
+/* Dropdown user */
+.dropdown-toggle-user {
+  font-weight: 500;
+  /* color: #0d3b66 !important; */
+}
+
+.dropdown-toggle-user i {
+  font-size: 1.5rem;
+  /* color: #0d3b66; */
+}
+
+/* Nút quay lại quản trị */
+.btn-admin-back {
+  font-weight: 500;
+  border-radius: 20px;
+  padding: 5px 12px;
+}
+
+/* =========================
+   Modal + Input + Button
+========================= */
+.modal {
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+}
+
+.modal-content {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 24px;
+  border-radius: 16px;
+  box-shadow: 0 5px 30px rgba(0, 0, 0, 0.15);
+}
+
+.form-control {
+  border-radius: 8px;
+  padding: 10px 12px;
+  border: 1px solid #ced4da;
+  font-size: 15px;
+  transition: border-color 0.2s ease;
+}
+
+.form-control:focus {
+  border-color: #4a90e2;
+  box-shadow: 0 0 0 0.15rem rgba(74, 144, 226, 0.25);
+}
+
+/* Nút */
+button.btn-primary {
+  background-color: #1a73e8;
+  border-radius: 8px;
+  border: none;
+}
+
+button.btn-primary:hover {
+  background-color: #1669c1;
+}
+
+button.btn-secondary {
+  border-radius: 8px;
+}
+
+.alert-danger {
+  font-size: 14px;
+}
+/* img {
+  height: 50px;
+  width: auto;
+  object-fit: contain;
+} */
+
+.navbar-brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  /* khoảng cách logo - text nếu có */
+}
+.fullname {
+  color: rgba(0, 0, 0, 0.65);
+  font-weight: 600;
+  /* font-size: 20px; */
+}
+
+@media (max-width: 991px) {
+  .navbar-collapse {
+    position: absolute;
+    top: 60px; /* chỉnh bằng chiều cao Navbar */
+    right: 0;
+    background: #fff;
+    width: 220px;
+    padding: 1rem;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+    z-index: 2000;
+  }
+}
